@@ -673,6 +673,19 @@ p {
   font-size: 12.5px;
 }
 
+.credit {
+  margin-top: 6px;
+  color: var(--faint);
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+}
+
+.credit strong {
+  font-family: var(--display);
+  font-weight: 650;
+  color: var(--muted);
+}
+
 /* ---------- Settings sheet ---------- */
 
 .sheet {

@@ -412,6 +412,7 @@ function Footer({ onReset }: { onReset: () => void }) {
         {armed ? 'Tap again to clear both counts' : 'Start new count'}
       </button>
       <small>Counts save on this device as you type.</small>
+      <p className="credit">Powered by <strong>OzTech Solutions</strong></p>
     </footer>
   )
 }
